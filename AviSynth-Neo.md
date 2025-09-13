@@ -45,7 +45,7 @@ Process the specified clip on the GPU.
 * int device_index = 0  
   * Specifies the GPU to use. If only one GPU is present, only 0 is valid. With two GPUs, 0 or 1 can be specified. There is no upper limit.  
 
-[Detailed explanation of OnCPU/OnCUDA behavior](https://github.com/rainman74/AviSynthPlus/wiki/OnDevice)  
+[Detailed explanation of OnCPU/OnCUDA behavior](https://github.com/rainman74/AviSynthNeo/wiki/OnDevice)  
 
 ### SetDeviceOpt(int)
 Option settings  
@@ -134,10 +134,10 @@ Outputs the filter graph.
 * bool repeat = false  
   * Only valid if nframes > 0. If true, outputs the filter graph repeatedly every nframes.  
 
-## [Function Objects](https://github.com/rainman74/AviSynthPlus/wiki/Language-New-Features)
+## [Function Objects](https://github.com/rainman74/AviSynthNeo/wiki/Language-New-Features)
 
 ## How to Develop CUDA Filters
 
 See the [sample](https://github.com/rainman74/AviSynthPlusCUDASample) and [AviSynthCUDAFilters](https://github.com/rainman74/AviSynthCUDAFilters).  
 
-Also, [Device Check](https://github.com/rainman74/AviSynthPlus/wiki/Device-Check) and [Plugin Interface specifications](https://github.com/rainman74/AviSynthPlus/wiki/Plugin-Interface) may be useful references.  
+Also, [Device Check](https://github.com/rainman74/AviSynthNeo/wiki/Device-Check) and [Plugin Interface specifications](https://github.com/rainman74/AviSynthNeo/wiki/Plugin-Interface) may be useful references.  
