@@ -5,4 +5,4 @@ Data flow: Upstream → Upstream cache → Thread → Transfer → Downstream ca
 Prefetch:
 * 0: No cache, sync
 * 1: Sync, async transfer, downstream cache
-* >=2: Threaded upstream prefetch, both caches enabled
+* 2: Threaded upstream prefetch, both caches enabled
